@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o BlueZone-Gallery.zip -d project
+        run: unzip -o dotvault-dec-25-2026-3-02-28-am.zip -d project
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'

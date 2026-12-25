@@ -6,7 +6,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Unzip project
-        run: unzip -o dotvault-dec-25-2026-4-11-52-am.zip -d project
+        run: unzip -o dotvault-dec-25-2026-8-53-36-pm.zip -d project
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
